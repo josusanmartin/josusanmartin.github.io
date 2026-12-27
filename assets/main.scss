@@ -304,13 +304,9 @@ footer a { padding-block: 6px; }
 .career p { grid-column: 1 / -1; color: var(--body); font-size: .97em; line-height: 1.55; max-width: 80ch; }
 .cv .section-head { margin-bottom: 12px; }
 .cv-links { display: flex; gap: 10px 24px; flex-wrap: wrap; color: var(--body); }
-.cv-links a, .cv-work a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--muted); }
+.cv-links a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--muted); }
 .cv section { margin-top: 48px; }
 .cv h2 { margin-bottom: 18px; }
-.cv-work { color: var(--body); }
-.cv-work li + li { margin-top: 10px; }
-.cv-work a { font-weight: 560; color: var(--ink); }
-.cv-work a:hover { color: var(--accent); }
 
 @media (max-width: 740px) {
   nav { position: relative; gap: 16px; }
@@ -363,5 +359,4 @@ footer a { padding-block: 6px; }
   .cv .career li, .cv .education li { grid-template-columns: 36% 1fr auto; gap: 2pt 8pt; padding-block: 7.5pt; break-inside: avoid; }
   .cv li > span:not(.dates) { grid-row: auto; grid-column: auto; }
   .cv .career p { margin: 0; line-height: 1.4; }
-  .cv-work li + li { margin-top: 5pt; }
 }
