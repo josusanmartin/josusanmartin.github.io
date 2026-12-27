@@ -22,7 +22,7 @@ I also built [Wirelingo](https://github.com/josusanmartin/wirelingo), a three-co
 
 I joined Mexico’s Ministry of Finance in 2014 as an advisor and became Director of Savings Studies in 2016. I was part of the team that worked on Mexico’s Fintech Law. In 2017, I led the Mexican Fintech Association, FinTech México, as managing director. We grew from 20 member companies to 60.
 
-I later co-founded and led Sixtant, a high-frequency trading and market-making firm. When BAX acquired Sixtant in 2024, I joined as CEO. I moved into an advisory role in June 2026.
+I co-founded Sixtant, a high-frequency trading and market-making firm, in 2019 and led it until 2024. I joined BAX as CEO through the Sixtant acquihire in November 2024 and became an advisor in June 2026.
 
 In 2018 I signed on as a [mentor and judge at Blockchain MX](https://x.com/josusanmartin/status/1042951305243680768). I also wrote [Crypto Weekly](/crypto-weekly/), a Spanish-language newsletter about Bitcoin and markets.
 

@@ -6,13 +6,14 @@
 
 - organization: BAX
   role: CEO, then advisor
+  short_role: CEO through the Sixtant acquihire, then advisor
   dates: 2024–present
-  summary: Joined as CEO after BAX acquired Sixtant. Led the integration of the trading desk and launched BAX Business. Became an advisor in June 2026.
+  summary: Joined BAX as CEO through the Sixtant acquihire in November 2024. Led the integration of the trading desk and launched BAX Business. Became an advisor in June 2026.
   featured: true
 
 - organization: Sixtant
   role: Co-founder and CEO
-  dates: 2019–2026
+  dates: 2019–2024
   summary: Co-founded a high-frequency trading and market-making firm in Mexico City. Led a team of seven building automated trading strategies for digital asset markets.
   featured: true
 

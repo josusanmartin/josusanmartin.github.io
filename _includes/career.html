@@ -3,7 +3,7 @@
     {% if include.compact and job.featured != true %}{% continue %}{% endif %}
     <li>
       <strong>{{ job.organization }}</strong>
-      <span>{{ job.role }}</span>
+      <span>{% if include.compact and job.short_role %}{{ job.short_role }}{% else %}{{ job.role }}{% endif %}</span>
       <span class="dates">{{ job.dates }}</span>
       {% unless include.compact %}<p>{{ job.summary }}</p>{% endunless %}
     </li>
