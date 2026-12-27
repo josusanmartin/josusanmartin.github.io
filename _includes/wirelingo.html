@@ -1,15 +1,14 @@
+{% assign chip = site.data.projects | where: "cover", "wirelingo" | first %}
 <div class="wirelingo">
-  <a class="die" href="/wirelingo/" aria-label="Explore the Wirelingo chip in 3D">
-    <img src="/assets/work/wirelingo.webp" alt="Wirelingo chip layout with three memory blocks" width="1100" height="455">
+  <a class="die" href="{{ chip.url }}" aria-label="Explore the Wirelingo chip in 3D">
+    <img src="/assets/work/wirelingo.webp" alt="Wirelingo chip layout with three memory blocks" width="1100" height="455" loading="lazy">
     {% include icon.html name="external" %}
   </a>
   <div>
-    <h3>Wirelingo</h3>
-    <p>I built a three-core ASIC for Jane Street’s protocol emulator competition. You can reprogram one core while the other two keep talking to the hardware.</p>
+    <h3>{{ chip.title }}</h3>
+    <p>{{ chip.intro }}</p>
     <div class="sources">
-      <a href="/wirelingo/lab/">Try Signal Lab</a>
-      <a href="/wirelingo/">3D layout</a>
-      <a href="https://github.com/josusanmartin/wirelingo">GitHub</a>
+      {% for link in chip.links %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
     </div>
   </div>
 </div>

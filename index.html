@@ -18,12 +18,10 @@ layout: default
   </div>
   <div class="features">
     {% for item in site.data.projects %}
-      {% if item.cover %}
-        <a class="feature" href="{{ item.url }}">
-          <div class="plate"><img src="/assets/work/{{ item.cover }}.webp" width="1280" height="700" alt=""></div>
-          <h3>{{ item.title }} {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}</h3>
-          <p>{{ item.intro }}</p>
-        </a>
+      {% if item.intro %}
+        <article class="artwork{% if item.wide %} wide{% endif %}">
+          {% include project-card.html project=item %}
+        </article>
       {% endif %}
     {% endfor %}
   </div>
@@ -33,18 +31,13 @@ layout: default
     <h2 id="more">More projects</h2>
     <a href="/projects/">View all {{ site.data.projects.size }} {% include icon.html name="arrow" %}</a>
   </div>
-  {% include wirelingo.html %}
-  <ul class="project-list">
+  <div class="features">
     {% for item in site.data.projects %}
       {% if item.home %}
-        <li><a href="{{ item.url }}">
-          <strong>{{ item.title }}</strong>
-          <span>{{ item.home }}</span>
-          {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}
-        </a></li>
+        <article class="artwork">{% include project-card.html project=item %}</article>
       {% endif %}
     {% endfor %}
-  </ul>
+  </div>
 </section>
 <section class="more" aria-labelledby="challenges">
   <div class="section-head">

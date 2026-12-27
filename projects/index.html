@@ -18,19 +18,10 @@ description: My research, competitions, software, hardware, and market experimen
     </div>
   </div>
   <p class="count" id="count" role="status">{{ site.data.projects.size }} projects</p>
-  <ul id="projects">
+  <ul id="projects" class="features">
     {% for item in site.data.projects %}
-      <li data-group="{{ item.group }}">
-        <div>
-          <h2><a href="{{ item.url }}">{{ item.title }} {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}</a></h2>
-          <p>{{ item.summary }}</p>
-          {% if item.links %}
-            <div class="sources">
-              {% for link in item.links %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
-            </div>
-          {% endif %}
-        </div>
-        <span>{{ item.group }}<br><time>{{ item.year }}</time></span>
+      <li class="artwork" data-group="{{ item.group }}">
+        {% include project-card.html project=item catalog=true %}
       </li>
     {% endfor %}
   </ul>

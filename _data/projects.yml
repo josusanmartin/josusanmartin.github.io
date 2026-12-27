@@ -39,6 +39,7 @@
   result: First overall
   group: Competitions
   year: 2026
+  cover: highload
   url: /blog/2026/01/18/the-game-has-changed-vibecoded-highload.html
   summary: I spent 30 days optimizing tiny programs for a 2014 Intel Xeon. In January I reached first place overall, and by February I held the top spot on nine of the twenty problems.
   links:
@@ -50,17 +51,23 @@
   result: Jane Street entry
   group: Hardware
   year: 2026
+  cover: wirelingo
+  wide: true
+  intro: I built a three-core ASIC for Jane Street’s protocol emulator competition. You can reprogram one core while the other two keep talking to the hardware.
   url: /wirelingo/
   summary: I designed Wirelingo, a three-core ASIC for Jane Street’s protocol emulator competition. It learns and emulates wire protocols. One core can switch protocols while the other two keep running. Try it in the simulator, or explore the chip layout in 3D.
   links:
-    Signal Lab: /wirelingo/lab/
+    Try Signal Lab: /wirelingo/lab/
+    3D layout: /wirelingo/
     GitHub: https://github.com/josusanmartin/wirelingo
 
 - title: Riemann Zeta
   group: Research
   year: 2026
+  cover: zeta
   url: https://www.riemannzeta.fun/
-  home: A leaderboard for machine-checked proofs about the zeros of the zeta function.
+  wide: true
+  intro: I built four leaderboards for machine-checked proofs about the zeros of the Riemann zeta function. Each new record has to pass a Lean verifier.
   summary: I built four leaderboards for Lean proofs about zeta zeros. In November I got two existing proofs to compile together and submitted a verified 83.625% lower bound for distinct zeros on the critical line.
   links:
     Proof story: /riemannzeta/
@@ -71,6 +78,7 @@
 - title: ScoreBench
   group: Research
   year: 2026
+  cover: scorebench
   url: https://scorebench.dev/
   home: A test bed for comparing solo agents and teams on the same budget.
   summary: I built tools to compare agent configurations on optimization problems. Give each run the same budget and follow how the score changes as agents try new solutions.
@@ -82,6 +90,7 @@
 - title: Rustorrent
   group: Software
   year: 2026
+  cover: rustorrent
   url: https://github.com/josusanmartin/rustorrent
   home: A BitTorrent client written in Rust, in a download under 1 MB.
   summary: I built a small BitTorrent client from the protocol specifications. The same binary runs a web interface, a terminal interface, and a command line.
@@ -93,6 +102,7 @@
   result: Tied for first
   group: Competitions
   year: 2026
+  cover: vliw
   url: https://www.paradigm.xyz/puzzles/anthropic-challenge
   summary: I tied for first at one point in the competition. My best kernel ran in 856 cycles on Anthropic’s simulated VLIW processor. I also helped fix the community judge when the challenge moved to Paradigm Puzzles.
   links:
@@ -103,6 +113,8 @@
 - title: Qwen4 on a single GPU
   group: Hardware
   year: 2026
+  cover: qwen
+  home: I got Qwen4 running at over 216 tokens per second on a single 24 GB RTX 3090.
   url: https://github.com/josusanmartin/qwen4-rtx3090
   summary: I ran Qwen4-35B-A3B at over 216 tokens per second on coding sessions on a 24 GB RTX 3090. On an RTX PRO 6000, I wrote CUDA and Triton kernels for running multiple agents at once.
   links:
@@ -111,6 +123,7 @@
 - title: Super-Exponential Growth in the Agentic Era
   group: Research
   year: 2026
+  cover: growth
   url: https://superexponentialgrowth.fun/
   summary: A working paper and interactive model of how AI agents could affect economic growth. Change the assumptions and see which ones drive the shape of the curve.
   links:
@@ -122,6 +135,7 @@
   result: First place
   group: Competitions
   year: 2026
+  cover: spec
   url: https://www.paradigm.xyz/puzzles/spec-hunt
   summary: I reached first place with 61 findings in Paradigm’s challenge to identify differences between a formal model of Solidity and the behavior of compiled programs.
 
@@ -130,6 +144,7 @@
   result: Three records
   group: Competitions
   year: 2026
+  cover: solidus
   url: https://www.paradigm.xyz/puzzles/verified-compiler
   summary: I set three records in Paradigm’s verified compiler challenge. Each improvement reduced gas costs while preserving the compiler’s machine-checked correctness proof.
   links:
@@ -140,6 +155,7 @@
   result: First overall
   group: Competitions
   year: 2026
+  cover: tensara
   url: https://x.com/josusanmartin/status/2048939010848919814
   summary: I reached first place on Tensara’s GPU programming leaderboard in April. I also proposed a new challenge based on the triangle multiplicative update used in protein structure models.
   links:
@@ -150,6 +166,7 @@
   result: Two first places
   group: Competitions
   year: 2026
+  cover: matrix
   url: https://openchallengelist.com/u/gpumode--josusanmartin
   summary: I topped the NVIDIA B200 boards for matrix multiplication (matmul_v2) and the triangle multiplicative update (trimul), with times of 92.04 and 553.98 microseconds respectively.
 
@@ -158,6 +175,7 @@
   result: First in AMM
   group: Competitions
   year: 2026
+  cover: amm
   url: https://www.paradigm.xyz/puzzles/amm
   summary: I reached first place in the AMM challenge with an adaptive fee strategy. For Prop AMM, I wrote a Rust strategy that could change the entire swap function in response to trading activity.
   links:
@@ -169,24 +187,28 @@
   result: OpenAI entry
   group: Competitions
   year: 2026
+  cover: golf
   url: https://github.com/openai/parameter-golf/pull/355
   summary: My entry in OpenAI’s challenge to train a language model that fits in 16 MB combined a bigram hash table with a sliding evaluation window.
 
 - title: NanoGPT training
   group: Research
   year: 2026
+  cover: nano
   url: https://github.com/KellerJordan/modded-nanogpt/pull/378
   summary: I proposed a change that lets a small language model copy repeated sequences from the same document. My training run finished 1.17 seconds faster than the baseline I tested.
 
 - title: Open Math Agents
   group: Research
   year: 2026
+  cover: math
   url: https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ajosusanmartin
   summary: I contributed Lean proof attempts to a collaborative effort on open mathematical problems, including Erdős problems 101 and 1052.
 
 - title: Optimization tools for coding agents
   group: Software
   year: 2026
+  cover: tools
   url: https://github.com/josusanmartin/problem-agnostic-optimization-skill
   summary: A Codex skill for improving a program against a measurable target. I separated the challenge adapters and progress logs so I could reuse them across problems.
   links:
@@ -196,78 +218,91 @@
 - title: WarpMoE
   group: Research
   year: 2026
+  cover: warp
   url: https://github.com/josusanmartin/warpmoe
   summary: A prototype for decoding quantized mixture-of-experts models on NVIDIA Ampere GPUs. The repository includes a CPU reference and an initial CUDA implementation.
 
 - title: AI Spend
   group: Software
   year: 2026
+  cover: spend
   url: https://aispend.fyi/
   summary: A calculator that puts a monthly AI bill in perspective by comparing it with typical household spending on AI in the US.
 
 - title: Hoymiles Solar Monitor
   group: Hardware
   year: 2026
+  cover: solar-monitor
   url: https://github.com/josusanmartin/hoymiles-solar-monitor
   summary: My solar panels were missing their monitoring dongle. I used an ESP32 and a radio to read production data directly from the microinverters and compare it with a daily forecast.
 
 - title: Mac Voice Bridge
   group: Software
   year: 2026
+  cover: voice
   url: https://github.com/josusanmartin/mac-voice-bridge
   summary: An experiment connecting a Mac voice assistant to a browser phone call, routing audio separately in each direction.
 
 - title: Remote Mounts
   group: Software
   year: 2026
+  cover: mounts
   url: https://github.com/josusanmartin/remote-mounts
   summary: A macOS menu bar app that mounts remote SSH servers as folders in Finder.
 
 - title: HalfScreen
   group: Software
   year: 2026
+  cover: halfscreen
   url: https://github.com/josusanmartin/halfscreen-macos
   summary: A menu bar switch for moving between full-screen and picture-by-picture resolutions on a Samsung 4K monitor.
 
 - title: Hype Car
   group: Software
   year: 2026
+  cover: hype
   url: https://github.com/josusanmartin/open-hype
   summary: An unofficial open-source Hype Machine player for Android phones and Android Auto.
 
 - title: Mercado
   group: Markets
   year: 2026
+  cover: mercado
   url: https://github.com/josusanmartin/mercado
   summary: A prototype on the Tempo testnet that ties six financial services together with a simulated Mexican peso token.
 
 - title: Basis Lab
   group: Markets
   year: 2026
+  cover: basis
   url: https://github.com/josusanmartin/basis-lab
   summary: An interactive tool for comparing price premiums and discounts across exchanges, backed by a Rust API.
 
 - title: Who is hiring?
   group: Research
   year: 2026
+  cover: hiring
   url: https://github.com/josusanmartin/HNhiring
   summary: An interactive chart of comment counts on Hacker News’ monthly hiring threads, with downloadable data.
 
 - title: Solar compiler
   group: Software
   year: 2026
+  cover: compiler
   url: https://github.com/paradigmxyz/solar/pull/754
   summary: I proposed changes to speed up parsing and semantic analysis in Paradigm’s Rust compiler for Solidity.
 
 - title: Ghostty rendering
   group: Software
   year: 2026
+  cover: ghostty
   url: https://github.com/josusanmartin/ghostty-render-repro
   summary: A small benchmark that tests how much rendering work a terminal can skip between frames by tracking which rows changed.
 
 - title: Polygon matching
   group: Research
   year: 2026
+  cover: polygon
   url: https://github.com/keenancrane/polygon-perfect-matching/pull/1
   summary: I worked on speeding up exact minimum-weight matching for points along the boundary of a convex polygon.
 
@@ -276,6 +311,7 @@
   result: Second in Pace
   group: Competitions
   year: 2026
+  cover: pen
   url: https://www.paradigm.xyz/puzzles/pace
   summary: I placed second on the average cash leaderboard in Pace, a game about competition between AI labs. In Sell This Pen, my 106-character pitch reached the top ten.
   links:
@@ -284,12 +320,14 @@
 - title: Dogfight
   group: Competitions
   year: 2026
+  cover: dogfight
   url: https://github.com/benedictbrady/dogfight-challenge/pull/23
   summary: I submitted a validation command and tests to help competitors check their models against the challenge’s parameter limit.
 
 - title: Lighter SDKs
   group: Markets
   year: 2026
+  cover: lighter
   url: https://github.com/elliottech/lighter-go/pull/81
   summary: I proposed changes to Lighter’s Go and Python SDKs that brought the time to sign a single order down from about 1.95 milliseconds to 64 microseconds in my benchmarks.
   links:
@@ -298,18 +336,21 @@
 - title: Manifold checkout
   group: Markets
   year: 2026
+  cover: checkout
   url: https://github.com/manifoldmarkets/manifold/pull/3806
   summary: I prototyped a checkout flow using embedded wallets and MEXAS transfers on Arbitrum for Manifold.
 
 - title: Aeris Keeper
   group: Software
   year: 2026
+  cover: aeris
   url: https://github.com/hjbarraza/aeris-keeper/pull/1
   summary: I proposed reliability improvements for a Mac utility that locks the screen when a hardware key is removed.
 
 - title: Sandoval Abogados
   group: Software
   year: 2026
+  cover: sandoval
   url: https://github.com/josusanmartin/sandoval
   summary: A static website for a Mexican law firm, published with GitHub Pages.
 
@@ -318,6 +359,7 @@
   result: 0.805 ms
   group: Competitions
   year: 2025
+  cover: advent
   url: https://github.com/josusanmartin/advent-25
   summary: I learned Rust by solving the 2025 puzzles. Running all twelve days in parallel took a median of 0.805 milliseconds on an M3 Max, excluding startup and output.
   links:
@@ -327,24 +369,28 @@
 - title: 1 Click BTC Treasury
   group: Markets
   year: 2025
+  cover: treasury
   url: https://github.com/josusanmartin/1clickbtctreasury-website
   summary: A landing page for a tool to launch a Bitcoin treasury company.
 
 - title: Cineteca Movie Filter
   group: Software
   year: 2024
+  cover: cinema
   url: https://github.com/josusanmartin/cineteca-filter
   summary: A Chrome extension that filters Cineteca Nacional screenings by the time I can get to the theater.
 
 - title: Clojure for ChatGPT
   group: Software
   year: 2024
+  cover: clojure
   url: https://github.com/josusanmartin/chatgpt-clojure-syntax
   summary: A browser extension that adds syntax highlighting to Clojure code blocks in ChatGPT.
 
 - title: Correlate
   group: Markets
   year: 2023
+  cover: correlate
   url: https://correlations.josusanmartin.com/
   summary: A browser-based terminal for exploring how Bitcoin and Ethereum move relative to traditional assets. Compare rolling correlations, beta, and volatility.
   links:
@@ -356,6 +402,7 @@
   result: Prizewinner
   group: Markets
   year: 2023
+  cover: xrpl
   url: https://github.com/SixtantIO/xrpl-hackathon
   summary: Our Sixtant team won a prize at Ripple’s XRPL Summer Hackathon for a prototype that lets people lend, borrow, and swap assets on the XRP Ledger.
   links:

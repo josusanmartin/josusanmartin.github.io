@@ -1,0 +1,24 @@
+{% assign project = include.project %}
+{% assign heading = 'h3' %}
+{% if include.catalog %}{% assign heading = 'h2' %}{% endif %}
+<a class="feature" href="{{ project.url }}">
+  {% if project.cover == 'wirelingo' %}
+    <div class="die"><img src="/assets/work/wirelingo.webp" alt="Wirelingo chip layout with three memory blocks" width="1100" height="455" loading="lazy"></div>
+  {% else %}
+    <div class="plate">
+      <img src="/assets/work/{{ project.cover }}.webp" width="1024" height="560" alt="" {% unless project.intro and project.wide != true %}loading="lazy"{% endunless %} decoding="async">
+    </div>
+  {% endif %}
+  {% if include.catalog %}<div class="card-meta">{{ project.group }} <span aria-hidden="true">·</span> <time>{{ project.year }}</time></div>{% endif %}
+  <{{ heading }}>{{ project.title }} {% if project.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}</{{ heading }}>
+  <p>{% if include.catalog %}{{ project.summary }}{% else %}{{ project.intro | default: project.home }}{% endif %}</p>
+</a>
+{% if include.catalog or project.wide %}
+  {% if project.links %}
+    <div class="sources">
+      {% for link in project.links %}
+        {% if include.catalog or forloop.index <= 3 %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endif %}
+      {% endfor %}
+    </div>
+  {% endif %}
+{% endif %}
