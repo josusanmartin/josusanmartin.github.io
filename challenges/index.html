@@ -1,0 +1,39 @@
+---
+layout: default
+title: Challenges
+section: Challenges
+description: My results on Paradigm Puzzles, GPU MODE, Highload.fun, and other programming and hardware challenges.
+---
+<div class="inner results">
+  <h1>Challenges</h1>
+  <p class="dek">I’ve held first place on several leaderboards at different times. Here are my best results and what I built along the way.</p>
+  {% assign boards = "Paradigm Puzzles,Performance,Hardware,Other competitions" | split: "," %}
+  {% for board in boards %}
+    {% assign items = site.data.projects | where: "board", board %}
+    <section class="more" id="{{ board | slugify }}">
+      <div class="section-head">
+        <h2>{{ board }}</h2>
+        {% if board == 'Paradigm Puzzles' %}<a href="https://www.paradigm.xyz/puzzles">Puzzles {% include icon.html name="external" %}</a>{% endif %}
+      </div>
+      {% if board == 'Hardware' %}
+        {% include wirelingo.html %}
+        <p class="build-note">I verified the design with simulation, formal proofs, and timing analysis. The chip has yet to be fabricated.</p>
+      {% else %}
+        {% for item in items %}
+          <article id="{{ item.title | slugify }}">
+            <div class="result-title">
+              <h3><a href="{{ item.url }}">{{ item.title }} {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}</a></h3>
+              <span>{{ item.result }}</span>
+            </div>
+            <p>{{ item.summary }}</p>
+            {% if item.links %}
+              <div class="sources">
+                {% for link in item.links %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
+              </div>
+            {% endif %}
+          </article>
+        {% endfor %}
+      {% endif %}
+    </section>
+  {% endfor %}
+</div>

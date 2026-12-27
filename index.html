@@ -33,6 +33,7 @@ layout: default
     <h2 id="more">More projects</h2>
     <a href="/projects/">View all {{ site.data.projects.size }} {% include icon.html name="arrow" %}</a>
   </div>
+  {% include wirelingo.html %}
   <ul class="project-list">
     {% for item in site.data.projects %}
       {% if item.home %}
@@ -45,10 +46,48 @@ layout: default
     {% endfor %}
   </ul>
 </section>
+<section class="more" aria-labelledby="challenges">
+  <div class="section-head">
+    <h2 id="challenges">Challenges</h2>
+    <a href="/challenges/">All results {% include icon.html name="arrow" %}</a>
+  </div>
+  <ul class="project-list">
+    <li><a href="/challenges/#paradigm-puzzles">
+      <strong>Paradigm Puzzles</strong>
+      <span>At different points I held first place in AMM and Spec Hunt, and tied for first on the Anthropic Take-Home.</span>
+      {% include icon.html name="arrow" %}
+    </a></li>
+    <li><a href="/challenges/#gpu-mode-kernel-benchmarks">
+      <strong>GPU MODE</strong>
+      <span>I topped two NVIDIA B200 leaderboards for matrix multiplication and triangle multiplicative update.</span>
+      {% include icon.html name="arrow" %}
+    </a></li>
+    <li><a href="/challenges/#highload-fun">
+      <strong>Highload.fun</strong>
+      <span>I reached #1 globally and held the top spot on nine of twenty problems.</span>
+      {% include icon.html name="arrow" %}
+    </a></li>
+  </ul>
+</section>
 <section class="more" aria-labelledby="writing">
   <div class="section-head">
     <h2 id="writing">Writing</h2>
     <a href="/blog/">All writing {% include icon.html name="arrow" %}</a>
   </div>
   {% include posts.html posts=site.categories.blog %}
+</section>
+
+<section class="more" aria-labelledby="episodes">
+  <div class="section-head">
+    <h2 id="episodes">Podcasts</h2>
+    <a href="/podcasts/">All {{ site.data.podcasts.size }} episodes {% include icon.html name="arrow" %}</a>
+  </div>
+  {% include episodes.html selected=true %}
+</section>
+<section class="more experience" aria-labelledby="experience">
+  <div class="section-head">
+    <h2 id="experience">Experience</h2>
+    <a href="/cv/">View CV {% include icon.html name="arrow" %}</a>
+  </div>
+  {% include career.html compact=true %}
 </section>

@@ -1,0 +1,39 @@
+- organization: Independent research
+  role: AI agents and optimization
+  dates: 2026–present
+  summary: Built ScoreBench to compare coding agents. Co-authored Swarm Scaling Laws with Dan Robinson and helped design the Muse Spark Open Kernel Challenge with Paradigm, Meta, and Andromeda.
+  featured: true
+
+- organization: BAX
+  role: CEO, then advisor
+  dates: 2024–present
+  summary: Joined as CEO after BAX acquired Sixtant. Led the integration of the trading desk and launched BAX Business. Became an advisor in June 2026.
+  featured: true
+
+- organization: Sixtant
+  role: Co-founder and CEO
+  dates: 2019–2026
+  summary: Co-founded a high-frequency trading and market-making firm in Mexico City. Led a team of seven building automated trading strategies for digital asset markets.
+  featured: true
+
+- organization: IndyFi Ventures
+  role: Partner, then advisor
+  dates: 2018–2023
+  summary: Worked in venture capital in Mexico City, first as a partner and then as an advisor from 2019.
+
+- organization: FinTech México
+  role: Managing Director
+  dates: '2017'
+  summary: Led the Mexican Fintech Association, represented member companies in public policy discussions, and grew membership from 20 companies to 60.
+  featured: true
+
+- organization: Mexico’s Ministry of Finance
+  role: Advisor, then Director of Savings Studies
+  dates: 2014–2017
+  summary: Advised the head of the Banking, Securities and Savings Unit before becoming Director de Estudios de Ahorro in January 2016. Contributed to the development of Mexico’s Fintech Law.
+  featured: true
+
+- organization: Banco Santander
+  role: Junior Analyst
+  dates: 2012–2013
+  summary: Built data quality checks for Santander México’s financial systems while working in Madrid.

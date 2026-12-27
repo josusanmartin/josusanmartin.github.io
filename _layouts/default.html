@@ -24,9 +24,17 @@
         </svg>
       </a>
       <nav aria-label="Main">
-        <a href="/projects/" {% if page.section == 'Projects' %}aria-current="page"{% endif %}>Projects</a>
-        <a href="/blog/" {% if page.section == 'Writing' %}aria-current="page"{% endif %}>Writing</a>
-        <a href="/about/" {% if page.section == 'About' %}aria-current="page"{% endif %}>About</a>
+        <button id="menu" type="button" aria-controls="sections" aria-expanded="false" aria-label="Menu" hidden>
+          {% include icon.html name="menu" %}{% include icon.html name="close" %}
+        </button>
+        <div id="sections">
+          {% assign sections = 'Projects,Challenges,Writing,Podcasts,About' | split: ',' %}
+          {% for section in sections %}
+            {% assign path = section | downcase %}
+            {% if section == 'Writing' %}{% assign path = 'blog' %}{% endif %}
+            <a href="/{{ path }}/"{% if page.section == section %} aria-current="page"{% endif %}>{{ section }}</a>
+          {% endfor %}
+        </div>
         <button id="theme" type="button" aria-label="Dark mode" hidden>
           <span class="moon">{% include icon.html name="moon" %}</span>
           <span class="sun">{% include icon.html name="sun" %}</span>
@@ -35,6 +43,25 @@
     </header>
     <script>
       {
+        const menu = document.getElementById('menu')
+        const nav = menu.closest('nav')
+        const closeMenu = () => menu.setAttribute('aria-expanded', 'false')
+        menu.hidden = false
+        menu.addEventListener('click', () => {
+          menu.setAttribute('aria-expanded', String(menu.getAttribute('aria-expanded') !== 'true'))
+        })
+        document.addEventListener('click', event => {
+          if (!nav.contains(event.target) || event.target.closest('a')) closeMenu()
+        })
+        nav.addEventListener('focusout', event => {
+          if (!nav.contains(event.relatedTarget)) closeMenu()
+        })
+        nav.addEventListener('keydown', event => {
+          if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+            closeMenu()
+            menu.focus()
+          }
+        })
         const root = document.documentElement
         const button = document.getElementById('theme')
         const preference = window.matchMedia('(prefers-color-scheme: dark)')
@@ -60,6 +87,7 @@
         <a href="https://github.com/{{ site.github_username }}">GitHub</a>
         <a href="https://x.com/{{ site.twitter_username }}">X</a>
         <a href="mailto:{{ site.email }}">Email</a>
+        <a href="/cv/">CV</a>
         <a href="/feed.xml">RSS</a>
       </div>
     </footer>

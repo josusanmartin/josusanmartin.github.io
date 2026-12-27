@@ -1,0 +1,20 @@
+<ul class="episodes">
+  {% for ep in site.data.podcasts %}
+    {% if include.selected and ep.featured != true %}{% continue %}{% endif %}
+    <li>
+      <img src="/assets/podcasts/{{ ep.cover }}.jpg" alt="" width="68" height="68" loading="lazy">
+      <div>
+        <p>{{ ep.show }}{% if ep.episode %} #{{ ep.episode }}{% endif %} <span aria-hidden="true">·</span> <time datetime="{{ ep.date | date: '%F' }}">{{ ep.date | date: "%b %Y" }}</time></p>
+        <strong lang="{{ ep.lang }}">{{ ep.title }}</strong>
+      </div>
+      <div class="listen">
+        <a href="https://open.spotify.com/episode/{{ ep.spotify }}" aria-label="Spotify, {{ ep.show }}">{% include icon.html name="spotify" %}Spotify</a>
+        {% if ep.apple %}
+          <a href="{{ ep.apple }}" aria-label="Apple Podcasts, {{ ep.show }}">{% include icon.html name="podcast" %}Apple Podcasts</a>
+        {% else %}
+          <a href="{{ ep.other_url }}" aria-label="{{ ep.other }}, {{ ep.show }}">{% include icon.html name="external" %}{{ ep.other }}</a>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,11 @@
+<ol class="career">
+  {% for job in site.data.career %}
+    {% if include.compact and job.featured != true %}{% continue %}{% endif %}
+    <li>
+      <strong>{{ job.organization }}</strong>
+      <span>{{ job.role }}</span>
+      <span class="dates">{{ job.dates }}</span>
+      {% unless include.compact %}<p>{{ job.summary }}</p>{% endunless %}
+    </li>
+  {% endfor %}
+</ol>

@@ -16,15 +16,21 @@ That led me to GPU kernels. I topped the [AMD × GPU MODE qualifying leaderboard
 
 How much does a new agent need to know about earlier attempts? At Paradigm, Dan Robinson and I tested what happens when you give the next agent just the best solution so far. We published [Swarm Scaling Laws](https://www.paradigm.xyz/writing/swarm-scaling-laws) and open-sourced [nanoclimb](https://github.com/paradigmxyz/nanoclimb) so others could try the same experiments.
 
+I also built [Wirelingo](https://github.com/josusanmartin/wirelingo), a three-core ASIC for Jane Street’s competition. My other projects include [Riemann Zeta](https://www.riemannzeta.fun/) and ECDSA.fail.
+
 ## Before the leaderboards
 
-I co-founded and led Sixtant, a high-frequency trading and market-making firm acquired in 2024. I later served as CEO of BAX. Earlier, I worked at Mexico’s Ministry of Finance and was managing director of FinTech México.
+I joined Mexico’s Ministry of Finance in 2014 as an advisor and became Director of Savings Studies in 2016. I was part of the team that worked on Mexico’s Fintech Law. In 2017, I led the Mexican Fintech Association, FinTech México, as managing director. We grew from 20 member companies to 60.
+
+I later co-founded and led Sixtant, a high-frequency trading and market-making firm. When BAX acquired Sixtant in 2024, I joined as CEO. I moved into an advisory role in June 2026.
 
 In 2018 I signed on as a [mentor and judge at Blockchain MX](https://x.com/josusanmartin/status/1042951305243680768). I also wrote [Crypto Weekly](/crypto-weekly/), a Spanish-language newsletter about Bitcoin and markets.
 
+[Read my CV](/cv/) or [listen to my podcast interviews](/podcasts/).
+
 ## Get in touch
 
-Email me at [{{ site.email }}](mailto:{{ site.email }}), or find me on [GitHub](https://github.com/{{ site.github_username }}) and [X](https://x.com/{{ site.twitter_username }}).
+Email me at [{{ site.email }}](mailto:{{ site.email }}), or find me on [GitHub](https://github.com/{{ site.github_username }}), [LinkedIn](https://www.linkedin.com/in/josusanmartin/), and [X](https://x.com/{{ site.twitter_username }}).
 
 <small>My writing is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).</small>
 </article>

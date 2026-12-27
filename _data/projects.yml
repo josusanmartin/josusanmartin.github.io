@@ -1,5 +1,7 @@
 # Display order also determines the order of the illustrated features and homepage picks.
 - title: AMD × GPU MODE
+  board: Performance
+  result: First in qualifying
   group: Competitions
   year: 2026
   cover: speedrun
@@ -33,21 +35,23 @@
     Challenge: https://openkernelchallenge.dev/
 
 - title: Highload.fun
+  board: Performance
+  result: First overall
   group: Competitions
   year: 2026
   url: /blog/2026/01/18/the-game-has-changed-vibecoded-highload.html
-  home: "How I reached #1 on the global leaderboard using coding agents."
   summary: I spent 30 days optimizing tiny programs for a 2014 Intel Xeon. In January I reached first place overall, and by February I held the top spot on nine of the twenty problems.
   links:
     My setup: /blog/2026/01/23/vibecoded-highload-setup-part-ii.html
     Results: https://x.com/josusanmartin/status/2019639574381654407
 
 - title: Wirelingo
+  board: Hardware
+  result: Jane Street entry
   group: Hardware
   year: 2026
   url: /wirelingo/
-  home: A programmable chip for Jane Street’s protocol emulator competition.
-  summary: I designed a three-core ASIC that learns and emulates wire protocols. One core can switch protocols while the other two keep running. Try it in the simulator, or explore the chip layout in 3D.
+  summary: I designed Wirelingo, a three-core ASIC for Jane Street’s protocol emulator competition. It learns and emulates wire protocols. One core can switch protocols while the other two keep running. Try it in the simulator, or explore the chip layout in 3D.
   links:
     Signal Lab: /wirelingo/lab/
     GitHub: https://github.com/josusanmartin/wirelingo
@@ -85,11 +89,14 @@
     Releases: https://github.com/josusanmartin/rustorrent/releases
 
 - title: Anthropic Take-Home Challenge
+  board: Paradigm Puzzles
+  result: Tied for first
   group: Competitions
   year: 2026
   url: https://www.paradigm.xyz/puzzles/anthropic-challenge
-  summary: I got my kernel down to 856 cycles on Anthropic’s simulated VLIW processor. I also helped fix the community judge when the challenge moved to Paradigm Puzzles.
+  summary: I tied for first at one point in the competition. My best kernel ran in 856 cycles on Anthropic’s simulated VLIW processor. I also helped fix the community judge when the challenge moved to Paradigm Puzzles.
   links:
+    Early result: https://x.com/josusanmartin/status/2015420636454121849
     Leaderboard update: https://x.com/josusanmartin/status/2077437675628298380
     Original problem: https://github.com/anthropics/original_performance_takehome
 
@@ -111,12 +118,16 @@
     Model: https://github.com/josusanmartin/superexponentialgrowth
 
 - title: Spec Hunt
+  board: Paradigm Puzzles
+  result: First place
   group: Competitions
   year: 2026
   url: https://www.paradigm.xyz/puzzles/spec-hunt
   summary: I reached first place with 61 findings in Paradigm’s challenge to identify differences between a formal model of Solidity and the behavior of compiled programs.
 
 - title: Solidus
+  board: Paradigm Puzzles
+  result: Three records
   group: Competitions
   year: 2026
   url: https://www.paradigm.xyz/puzzles/verified-compiler
@@ -125,6 +136,8 @@
     Contributions: https://github.com/paradigmxyz/solidus/pulls?q=is%3Apr+author%3Ajosusanmartin
 
 - title: Tensara
+  board: Performance
+  result: First overall
   group: Competitions
   year: 2026
   url: https://x.com/josusanmartin/status/2048939010848919814
@@ -133,12 +146,16 @@
     Proposed problem: https://github.com/tensara/problems/pull/66
 
 - title: GPU MODE kernel benchmarks
+  board: Performance
+  result: Two first places
   group: Competitions
   year: 2026
   url: https://openchallengelist.com/u/gpumode--josusanmartin
   summary: I topped the NVIDIA B200 boards for matrix multiplication (matmul_v2) and the triangle multiplicative update (trimul), with times of 92.04 and 553.98 microseconds respectively.
 
 - title: AMM and Prop AMM challenges
+  board: Paradigm Puzzles
+  result: First in AMM
   group: Competitions
   year: 2026
   url: https://www.paradigm.xyz/puzzles/amm
@@ -148,6 +165,8 @@
     Prop AMM: https://www.paradigm.xyz/puzzles/prop-amm
 
 - title: Parameter Golf
+  board: Other competitions
+  result: OpenAI entry
   group: Competitions
   year: 2026
   url: https://github.com/openai/parameter-golf/pull/355
@@ -253,6 +272,8 @@
   summary: I worked on speeding up exact minimum-weight matching for points along the boundary of a convex polygon.
 
 - title: Pace and Sell This Pen
+  board: Paradigm Puzzles
+  result: Second in Pace
   group: Competitions
   year: 2026
   url: https://www.paradigm.xyz/puzzles/pace
@@ -293,6 +314,8 @@
   summary: A static website for a Mexican law firm, published with GitHub Pages.
 
 - title: Advent of Code in Rust
+  board: Performance
+  result: 0.805 ms
   group: Competitions
   year: 2025
   url: https://github.com/josusanmartin/advent-25
@@ -329,6 +352,8 @@
     GitHub: https://github.com/josusanmartin/correlations
 
 - title: XRPL Money Market
+  board: Other competitions
+  result: Prizewinner
   group: Markets
   year: 2023
   url: https://github.com/SixtantIO/xrpl-hackathon
