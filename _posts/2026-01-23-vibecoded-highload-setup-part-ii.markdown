@@ -5,13 +5,13 @@ date: 2026-01-23 10:00:00 -0600
 categories: blog
 ---
 
-*This is Part II. Part I is here: [https://josusanmartin.com/blog/2026/01/18/the-game-has-changed-vibecoded-highload.html](https://josusanmartin.com/blog/2026/01/18/the-game-has-changed-vibecoded-highload.html).*
+*I wrote Part II because a bunch of you asked to see my setup after I posted my results on Twitter. Apologies in advance for the writing. It’s not very good, and the whole thing reads like AI wrote it.*
+
+*If you're allergic to AI-written code or AI-written text, [Part I](https://josusanmartin.com/blog/2026/01/18/the-game-has-changed-vibecoded-highload.html) should be enough.*
 
 *TL;DR: My setup is not an automated multi-agent pipeline. I mostly work out of VS Code on my MacBook, iterate + profile on a fast Contabo box, and validate on a Hetzner instance that matches the Highload CPU. Then I submit to Highload for the final verdict.*
 
 --- 
-
-After sharing my results on Twitter, the most common request was: "Okay, what's your setup?"
 
 I'm going to disappoint you up front: it's not some multi-agent setup with an orchestrator, fully automated, posting to GitHub. My approach is much more rudimentary. It's mostly VS Code, a couple rented servers, and an unholy amount of iteration. Also: my "repo" is... not a repo. It's a crime scene.
 
