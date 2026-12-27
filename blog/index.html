@@ -1,12 +1,25 @@
 ---
 layout: default
+title: Writing
+section: Writing
+description: Essays on performance engineering, AI agents, and formal proofs, plus the Spanish-language Crypto Weekly archive.
 ---
-
-<h2>Blog</h2>
-{% for post in site.categories.blog %}
-		<time>{{ post.date | date: "%b %-d, %Y" }}</time>
-		<h3><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h3>
-{% endfor %}
-
-<p>subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-
+<div class="inner">
+  <div class="section-head">
+    <h1>Writing</h1>
+    <a href="/feed.xml">RSS feed {% include icon.html name="external" %}</a>
+  </div>
+  {% include posts.html posts=site.categories.blog %}
+  <section class="more">
+    <div class="section-head"><h2>With Paradigm</h2></div>
+    <ul class="reading-list">
+      <li><a href="https://www.paradigm.xyz/writing/swarm-scaling-laws"><span>Swarm Scaling Laws {% include icon.html name="external" %}</span><time datetime="2026-12-18">Dec 18, 2026</time></a></li>
+      <li><a href="https://www.paradigm.xyz/writing/muse-spark-open-kernel-challenge-conclusion"><span>Muse Spark Open Kernel Challenge results {% include icon.html name="external" %}</span><time datetime="2026-12-07">Dec 7, 2026</time></a></li>
+      <li><a href="https://www.paradigm.xyz/writing/muse-spark-open-kernel-challenge"><span>Muse Spark Open Kernel Challenge {% include icon.html name="external" %}</span><time datetime="2026-10-22">Oct 22, 2026</time></a></li>
+    </ul>
+  </section>
+  <section class="more">
+    <div class="section-head"><h2>Earlier writing</h2></div>
+    <ul class="reading-list"><li><a href="/crypto-weekly/"><span>Crypto Weekly (en español)</span><time datetime="2019">2019</time></a></li></ul>
+  </section>
+</div>

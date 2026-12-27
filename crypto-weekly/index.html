@@ -1,12 +1,13 @@
 ---
 layout: default
+title: Crypto Weekly
+section: Writing
+description: Archivo de mi newsletter en español sobre Bitcoin, criptomonedas y mercados.
 ---
-
-<h2>Crypto Weekly</h2>
-{% for post in site.categories.crypto-weekly %}
-		<time>{{ post.date | date: "%b %-d, %Y" }}</time>
-		<h3><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h3>
-{% endfor %}
-
-<p>subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-
+<div class="inner" lang="es">
+  <h1>Crypto Weekly</h1>
+  <p class="dek">Archivo de mi newsletter sobre Bitcoin, criptomonedas y mercados.</p>
+  {% assign newsletter = site.categories['crypto-weekly'] %}
+  {% include posts.html posts=newsletter %}
+  <p class="archive-note">Este boletín se publicó de forma independiente. Los autores podrían haber tenido posiciones en los activos o empresas mencionados. Los artículos no constituyen asesoramiento financiero.</p>
+</div>

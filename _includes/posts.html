@@ -1,0 +1,11 @@
+<ul class="reading-list">
+  {% for post in include.posts %}
+    {% if post.unlisted %}{% continue %}{% endif %}
+    <li>
+      <a href="{{ post.url }}">
+        <span>{{ post.title | escape }}</span>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      </a>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/assets/jsm.svg" type="image/svg+xml">
+    <link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      try {
+        const mode = localStorage.getItem('theme')
+        if (mode === 'dark' || mode === 'light') document.documentElement.dataset.theme = mode
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="/assets/main.css">
+    {% seo %}
+    {% feed_meta %}
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead wrap">
+      <a href="/" class="monogram" aria-label="Josu San Martin home">
+        <svg width="61" height="24" viewBox="0 0 51 20" fill="currentColor" aria-hidden="true">
+          <path d="M4 1h10v15h-2v2H2v-2H0v-6h4v4h6V5H4zM18 1h12v4H20v3h8v2h2v6h-2v2H16v-4h10v-3h-8V9h-2V3h2zM32 1h5v3h2v3h2V4h2V1h5v17h-4V8h-2v4h-4V8h-2v10h-4z"/>
+        </svg>
+      </a>
+      <nav aria-label="Main">
+        <a href="/projects/" {% if page.section == 'Projects' %}aria-current="page"{% endif %}>Projects</a>
+        <a href="/blog/" {% if page.section == 'Writing' %}aria-current="page"{% endif %}>Writing</a>
+        <a href="/about/" {% if page.section == 'About' %}aria-current="page"{% endif %}>About</a>
+        <button id="theme" type="button" aria-label="Dark mode" hidden>
+          <span class="moon">{% include icon.html name="moon" %}</span>
+          <span class="sun">{% include icon.html name="sun" %}</span>
+        </button>
+      </nav>
+    </header>
+    <script>
+      {
+        const root = document.documentElement
+        const button = document.getElementById('theme')
+        const preference = window.matchMedia('(prefers-color-scheme: dark)')
+        function reflectTheme() {
+          const dark = root.dataset.theme ? root.dataset.theme === 'dark' : preference.matches
+          button.setAttribute('aria-pressed', String(dark))
+          button.title = dark ? 'Use light mode' : 'Use dark mode'
+        }
+        button.hidden = false
+        button.addEventListener('click', () => {
+          root.dataset.theme = button.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark'
+          try { localStorage.setItem('theme', root.dataset.theme) } catch {}
+          reflectTheme()
+        })
+        preference.addEventListener('change', reflectTheme)
+        reflectTheme()
+      }
+    </script>
+    <main id="main" class="wrap">{{ content }}</main>
+    <footer class="wrap">
+      <a href="/">Josu San Martin</a>
+      <div>
+        <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+        <a href="https://x.com/{{ site.twitter_username }}">X</a>
+        <a href="mailto:{{ site.email }}">Email</a>
+        <a href="/feed.xml">RSS</a>
+      </div>
+    </footer>
+  </body>
+</html>

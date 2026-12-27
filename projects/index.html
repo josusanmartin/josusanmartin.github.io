@@ -1,0 +1,39 @@
+---
+layout: default
+section: Projects
+title: Projects
+description: My research, competitions, software, hardware, and market experiments, with links to the code, papers, and leaderboards.
+---
+<div class="inner catalog">
+  <h1>Projects</h1>
+  <div id="tools" hidden>
+    <label class="search">
+      {% include icon.html name="search" %}
+      <input type="search" id="search" aria-label="Search projects" placeholder="Search projects" autocomplete="off">
+    </label>
+    <div class="filters" role="group" aria-label="Filter by topic">
+      <button type="button" aria-pressed="true">All</button>
+      {% assign groups = site.data.projects | map: 'group' | uniq | sort %}
+      {% for group in groups %}<button type="button" aria-pressed="false">{{ group }}</button>{% endfor %}
+    </div>
+  </div>
+  <p class="count" id="count" role="status">{{ site.data.projects.size }} projects</p>
+  <ul id="projects">
+    {% for item in site.data.projects %}
+      <li data-group="{{ item.group }}">
+        <div>
+          <h2><a href="{{ item.url }}">{{ item.title }} {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}</a></h2>
+          <p>{{ item.summary }}</p>
+          {% if item.links %}
+            <div class="sources">
+              {% for link in item.links %}<a href="{{ link[1] }}">{{ link[0] }}</a>{% endfor %}
+            </div>
+          {% endif %}
+        </div>
+        <span>{{ item.group }}<br><time>{{ item.year }}</time></span>
+      </li>
+    {% endfor %}
+  </ul>
+  <button id="clear" hidden type="button">Clear search and filters</button>
+</div>
+<script src="/assets/projects.js"></script>

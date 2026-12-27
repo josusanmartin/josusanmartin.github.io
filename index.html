@@ -1,0 +1,54 @@
+---
+layout: default
+---
+<section class="hero" aria-labelledby="name">
+  <div class="introduction">
+    <h1 id="name">Josu San Martin</h1>
+    <p>I study how AI agents work together and use them to optimize GPU kernels. I co‑founded Sixtant, a high‑frequency trading firm in Mexico City.</p>
+    {% include contact.html %}
+  </div>
+  <div class="portrait">
+    <img src="/assets/josu.webp" alt="Josu San Martin" width="800" height="800" fetchpriority="high">
+  </div>
+</section>
+<section class="featured" aria-labelledby="featured">
+  <div class="section-head">
+    <h2 id="featured">Featured work</h2>
+    <a href="/projects/">All projects {% include icon.html name="arrow" %}</a>
+  </div>
+  <div class="features">
+    {% for item in site.data.projects %}
+      {% if item.cover %}
+        <a class="feature" href="{{ item.url }}">
+          <div class="plate"><img src="/assets/work/{{ item.cover }}.webp" width="1280" height="700" alt=""></div>
+          <h3>{{ item.title }} {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}</h3>
+          <p>{{ item.intro }}</p>
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+<section class="more" aria-labelledby="more">
+  <div class="section-head">
+    <h2 id="more">More projects</h2>
+    <a href="/projects/">View all {{ site.data.projects.size }} {% include icon.html name="arrow" %}</a>
+  </div>
+  <ul class="project-list">
+    {% for item in site.data.projects %}
+      {% if item.home %}
+        <li><a href="{{ item.url }}">
+          <strong>{{ item.title }}</strong>
+          <span>{{ item.home }}</span>
+          {% if item.url contains "https://" %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow" %}{% endif %}
+        </a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</section>
+<section class="more" aria-labelledby="writing">
+  <div class="section-head">
+    <h2 id="writing">Writing</h2>
+    <a href="/blog/">All writing {% include icon.html name="arrow" %}</a>
+  </div>
+  {% include posts.html posts=site.categories.blog %}
+</section>
