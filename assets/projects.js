@@ -3,7 +3,9 @@ const clear = document.getElementById('clear')
 const buttons = [...document.querySelectorAll('.filters button')]
 const results = document.getElementById('count')
 const projects = [...document.querySelectorAll('#projects li')].map(row => ({
-  row, text: row.textContent.toLowerCase(), group: row.dataset.group
+  row,
+  text: (row.textContent + ' ' + row.querySelector('.feature').href).toLowerCase(),
+  group: row.dataset.group
 }))
 
 function filterProjects(group) {

@@ -87,6 +87,13 @@
     Agent skill: https://github.com/josusanmartin/scorebench-skill
     Field notes: https://github.com/josusanmartin/scorebench-swarm-vs-solo-exp27
 
+- title: PQ Migration Fail
+  group: Research
+  year: 2026
+  cover: pq-migration
+  url: https://pqmigration.fail/
+  summary: I document what went wrong when teams switched to post-quantum cryptography, with timelines, reported losses, and links to primary sources.
+
 - title: Rustorrent
   group: Software
   year: 2026
@@ -268,8 +275,8 @@
   group: Markets
   year: 2026
   cover: mercado
-  url: https://github.com/josusanmartin/mercado
-  summary: A prototype on the Tempo testnet that ties six financial services together with a simulated Mexican peso token.
+  url: https://mercado-lovat-eight.vercel.app/
+  summary: I built six apps around a simulated Mexican peso on Tempo’s testnet. Try sending a remittance, paying a merchant, or taking out a loan with test tokens.
 
 - title: Basis Lab
   group: Markets
@@ -282,8 +289,8 @@
   group: Research
   year: 2026
   cover: hiring
-  url: https://github.com/josusanmartin/HNhiring
-  summary: An interactive chart of comment counts on Hacker News’ monthly hiring threads, with downloadable data.
+  url: https://hnhiring.josusanmartin.com/
+  summary: I charted hiring activity on Hacker News. Compare monthly job posts by category or see how hiring changes relative to all comments on the site.
 
 - title: Solar compiler
   group: Software
@@ -306,24 +313,6 @@
   url: https://github.com/keenancrane/polygon-perfect-matching/pull/1
   summary: I worked on speeding up exact minimum-weight matching for points along the boundary of a convex polygon.
 
-- title: Pace and Sell This Pen
-  board: Paradigm Puzzles
-  result: Second in Pace
-  group: Competitions
-  year: 2026
-  cover: pen
-  url: https://www.paradigm.xyz/puzzles/pace
-  summary: I placed second on the average cash leaderboard in Pace, a game about competition between AI labs. In Sell This Pen, my 106-character pitch reached the top ten.
-  links:
-    Sell This Pen: https://www.paradigm.xyz/puzzles/persuasion
-
-- title: Dogfight
-  group: Competitions
-  year: 2026
-  cover: dogfight
-  url: https://github.com/benedictbrady/dogfight-challenge/pull/23
-  summary: I submitted a validation command and tests to help competitors check their models against the challenge’s parameter limit.
-
 - title: Lighter SDKs
   group: Markets
   year: 2026
@@ -333,26 +322,12 @@
   links:
     Python SDK: https://github.com/elliottech/lighter-python/pull/165
 
-- title: Manifold checkout
-  group: Markets
-  year: 2026
-  cover: checkout
-  url: https://github.com/manifoldmarkets/manifold/pull/3806
-  summary: I prototyped a checkout flow using embedded wallets and MEXAS transfers on Arbitrum for Manifold.
-
 - title: Aeris Keeper
   group: Software
   year: 2026
   cover: aeris
   url: https://github.com/hjbarraza/aeris-keeper/pull/1
   summary: I proposed reliability improvements for a Mac utility that locks the screen when a hardware key is removed.
-
-- title: Sandoval Abogados
-  group: Software
-  year: 2026
-  cover: sandoval
-  url: https://github.com/josusanmartin/sandoval
-  summary: A static website for a Mexican law firm, published with GitHub Pages.
 
 - title: Advent of Code in Rust
   board: Performance
@@ -366,26 +341,12 @@
     Qwen comparison: https://github.com/josusanmartin/advent-25-qwen-38-27B
     2024 solutions: https://github.com/josusanmartin/advent-2024
 
-- title: 1 Click BTC Treasury
-  group: Markets
-  year: 2025
-  cover: treasury
-  url: https://github.com/josusanmartin/1clickbtctreasury-website
-  summary: A landing page for a tool to launch a Bitcoin treasury company.
-
 - title: Cineteca Movie Filter
   group: Software
   year: 2024
   cover: cinema
   url: https://github.com/josusanmartin/cineteca-filter
   summary: A Chrome extension that filters Cineteca Nacional screenings by the time I can get to the theater.
-
-- title: Clojure for ChatGPT
-  group: Software
-  year: 2024
-  cover: clojure
-  url: https://github.com/josusanmartin/chatgpt-clojure-syntax
-  summary: A browser extension that adds syntax highlighting to Clojure code blocks in ChatGPT.
 
 - title: Correlate
   group: Markets
